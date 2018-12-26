@@ -1,1 +1,1 @@
-Estrategia 1
+descricao
